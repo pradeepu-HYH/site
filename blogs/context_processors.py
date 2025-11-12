@@ -1,6 +1,8 @@
 from .models import Blog, Comment, User
 from django.utils import timezone
 
+
+
 def notifications(request):
     if not request.user.is_authenticated:
         return {}
